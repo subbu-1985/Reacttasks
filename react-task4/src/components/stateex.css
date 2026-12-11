@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: rgb(47, 206, 255);
+}
+
+/* Dashboard layout */
+
+.counter-dashboard {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(
+    ellipse at top,
+    #0ac8de,
+    #08e71e 80%
+  );
+  color: #ffffff;
+}
+
+/* Header */
+
+.counter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 8%;
+}
+
+.counter-header h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-shadow: 0 3px 12px rgba(17, 24, 39, 0.22);
+}
+
+.counter-header span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+/* Main content */
+
+.counter-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+/* Counter card */
+
+.counter-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px 30px;
+  background: #1b2439;
+  border: 1px solid #37425d;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.counter-tag {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c7d2fe;
+  margin-bottom: 12px;
+}
+
+.counter-card h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 34px;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: -1px;
+  background: linear-gradient(135deg, #ffffff 25%, #c7d2fe 75%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.counter-description {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.6;
+  color: #cbd5e1;
+  letter-spacing: 0.3px;
+}
+
+/* Count display */
+
+.count-display {
+  background: #111827;
+  border: 1px solid #303d57;
+  border-radius: 18px;
+  padding: 25px 15px;
+  margin: 30px 0;
+}
+
+.count-display p {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.count-display h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 88px;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: -4px;
+  color: #c7d2fe;
+  text-shadow:
+    0 4px 0 #4f46e5,
+    0 12px 30px rgba(129, 140, 248, 0.45);
+}
+
+/* Buttons */
+
+.counter-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.counter-card button {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.4px;
+  text-transform: capitalize;
+  border-radius: 12px;
+  padding: 15px 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.increment-btn,
+.decrement-btn {
+  flex: 1;
+}
+
+.increment-btn {
+  background: #818cf8;
+  color: #111827;
+  border: 1px solid #818cf8;
+}
+
+.increment-btn:hover {
+  background: #a5b4fc;
+  transform: translateY(-2px);
+}
+
+.decrement-btn {
+  background: rgba(248, 113, 113, 0.08);
+  color: #fca5a5;
+  border: 1px solid #75424c;
+}
+
+.decrement-btn:hover:not(:disabled) {
+  background: rgba(248, 113, 113, 0.18);
+  transform: translateY(-2px);
+}
+
+.decrement-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  width: 100%;
+  margin-top: 12px;
+  background: transparent;
+  color: #cbd5e1;
+  border: 1px solid #475569;
+}
+
+.reset-btn:hover {
+  background: #303d57;
+}
+
+.counter-card button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Footer */
+
+.counter-footer {
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 12px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  letter-spacing: 0.8px;
+  color: #94a3b8;
+}
+
+/* Responsive styles */
+
+@media (max-width: 500px) {
+  .counter-header {
+    padding: 22px 20px;
+  }
+
+  .counter-header h2 {
+    font-size: 16px;
+  }
+
+  .counter-header span {
+    font-size: 10px;
+  }
+
+  .counter-card {
+    padding: 30px 20px;
+  }
+
+  .counter-card h1 {
+    font-size: 25px;
+  }
+
+  .count-display h2 {
+    font-size: 70px;
+  }
+
+  .counter-card button {
+    font-size: 12px;
+  }
+}

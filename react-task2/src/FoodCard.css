@@ -1,0 +1,143 @@
+.food-card {
+  min-width: 0;
+  background-color: #ffffff;
+  border: 1px solid #f0e8e1;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(31, 27, 24, 0.08);
+}
+
+.food-image-wrap {
+  position: relative;
+  margin: 8px 8px 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.food-img {
+  width: 100%;
+  height: clamp(170px, 18vw, 175px);
+  object-fit: cover;
+  display: block;
+}
+
+.food-card:hover .food-img {
+  transform: scale(1.04);
+}
+
+.food-rating {
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  padding: 7px 9px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #17211b;
+  font-size: 11px;
+  font-weight: 900;
+  box-shadow: 0 6px 16px rgba(23, 33, 27, 0.10);
+}
+
+.food-body {
+  padding: 16px;
+}
+
+.food-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.food-copy {
+  min-height: 68px;
+}
+
+.food-name {
+  min-width: 0;
+  margin-bottom: 5px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f1b18;
+}
+
+.food-price {
+  flex-shrink: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ea6c3c;
+}
+
+.food-desc {
+  font-size: 12px;
+  color: #8c827a;
+  margin-bottom: 14px;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #f5efe9;
+  font-size: 12px;
+  color: #6e645c;
+}
+
+.food-bottom small {
+  display: block;
+  color: #9aa39d;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 2px;
+}
+
+.food-rating {
+  font-weight: 600;
+  color: #1f1b18;
+}
+
+.add-btn {
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 11px;
+  background: #17211b;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.add-btn:hover {
+  background: #ef6a3a;
+  transform: rotate(90deg);
+}
+
+.food-time {
+  color: #718078;
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 560px) {
+  .food-img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 380px) {
+  .food-img {
+    height: 190px;
+  }
+}
