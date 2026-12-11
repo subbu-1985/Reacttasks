@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "./static/css/main.00c92a96.css",
+    "main.js": "./static/js/main.3664e015.js",
+    "static/media/FoodieHub Fresh Food Logo.png": "./static/media/FoodieHub Fresh Food Logo.fc58372328cb3394c117.png",
+    "index.html": "./index.html",
+    "main.00c92a96.css.map": "./static/css/main.00c92a96.css.map",
+    "main.3664e015.js.map": "./static/js/main.3664e015.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.00c92a96.css",
+    "static/js/main.3664e015.js"
+  ]
+}
